@@ -1,5 +1,5 @@
-const CACHE = "lale-f45c7dcca8";
-const FILES = ["./","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png","assets/index-B_s50RED.js","assets/index-BxtNDMtN.css","assets/onest-cyrillic-B4DTQzs9.woff2","assets/onest-latin-BXvespbm.woff2","assets/onest-latin-ext-BB1CCQzJ.woff2"];
+const CACHE = "lale-a27bac604f";
+const FILES = ["./","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png","assets/index-CpcPbhaA.js","assets/index-BxtNDMtN.css","assets/onest-cyrillic-B4DTQzs9.woff2","assets/onest-latin-BXvespbm.woff2","assets/onest-latin-ext-BB1CCQzJ.woff2"];
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))));
 self.addEventListener("activate", (e) =>
